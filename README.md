@@ -46,7 +46,7 @@ We may update this policy. The "Last updated" date will change. Continued use of
 
 ## Contact
 
-For privacy questions: **[your-email@example.com]**
+For privacy questions: **sgot7324@gmail.com**
 
 ---
 

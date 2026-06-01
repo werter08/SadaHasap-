@@ -49,5 +49,3 @@ We may update this policy. The "Last updated" date will change. Continued use of
 For privacy questions: **sgot7324@gmail.com**
 
 ---
-
-*Host this file at a public URL (e.g. GitHub Pages) and paste that URL into App Store Connect → App Privacy → Privacy Policy URL.*

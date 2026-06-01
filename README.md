@@ -1,13 +1,21 @@
+# Sada Hasap
+
 Offline notes and personal budget for iOS. No account required.
+
 ## Support
+
 - **Email:** sgot7324@gmail.com  
 - **Privacy policy:** see below  
+
 **Common questions**
+
 - **Lost data?** Data stays on your device. Restore from a backup file you exported (Settings → Export data). We cannot recover data from our side.
 - **Import failed?** Use a `.json` backup exported from Sada Hasap. Try *Import (merge)* first.
 - **Languages:** English, Russian, Turkish, Turkmen — change in Settings.
+
 ---
-# Privacy Policy — Sada Hasap# Privacy Policy — Sada Hasap
+
+# Privacy Policy — Sada Hasap
 
 **Last updated:** June 1, 2026
 

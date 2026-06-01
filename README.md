@@ -2,7 +2,7 @@
 
 **Last updated:** June 1, 2026
 
-Sada Hasap ("the App") is published by **[Your Company or Name]** ("we", "us"). This policy explains how the App handles information.
+Sada Hasap ("the App") is published by **Sada Tech** ("we", "us"). This policy explains how the App handles information.
 
 ## Summary
 
